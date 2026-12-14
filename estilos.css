@@ -37,7 +37,7 @@ button{background:none;border:0;padding:0}
 .edicion span{margin-inline:.23em;opacity:.72}
 h1{font-size:clamp(3.4rem,6.5vw,5.4rem);line-height:1.02;letter-spacing:-.058em;font-weight:650;margin:.19em 0 .24em}
 .bajada{font-size:clamp(1.03rem,1.45vw,1.18rem);color:#d7e3e7;max-width:30em;text-wrap:pretty}
-.acciones{gap:1.95rem;align-self:start;margin-top:1.85rem}
+.acciones{flex-wrap:wrap;gap:1.95rem;align-self:start;margin-top:1.85rem}
 .boton,.ver,.pie a{justify-content:center;gap:.55rem}
 .boton{border-radius:6px;color:#092539;background:var(--acento);min-height:50px;padding:.74em 1.34em;text-decoration:none;font-weight:650;transition:background .15s}
 .boton:hover{background:#ffc686}
@@ -77,8 +77,8 @@ dialog::backdrop{background:#011725b8}
 .cerrar:hover{color:var(--acento)}
 .campos{padding:1.45rem 1.85rem 1.6rem;display:grid;gap:1rem}
 #privacidad,.nota,#mensaje{font-size:.9rem;line-height:1.45}
-.par{display:grid;grid-template-columns:1fr 2.4fr;gap:1rem}
-label{display:block;font-size:.93rem;font-weight:600}
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:1rem}
+label{display:block;min-width:0;font-size:.93rem;font-weight:600}
 label span{font-weight:400;color:var(--gris)}
 input,textarea{display:block;font-weight:400;font-size:1rem;line-height:1.35;width:100%;background:white;padding:.62rem .75rem;border:1px solid #9bafb9;border-radius:5px;margin-top:.33rem;resize:vertical}
 input:focus,textarea:focus{outline:2px solid #27617c;outline-offset:0}
@@ -97,6 +97,7 @@ input:focus,textarea:focus{outline:2px solid #27617c;outline-offset:0}
   .grafica{inset:0 -20% 46% 50%}.grafica::before{background-size:19px 19px}
   .presentacion .edicion{font-size:clamp(.61rem,2.45vw,.78rem);letter-spacing:.09em}
   h1{align-self:start;font-size:clamp(2.15rem,8.6vw,3.7rem);margin:.26em 0 .4em}
+  .bajada,.acciones{grid-column:1/-1}
   .bajada{max-width:100%;margin-top:1.3em;font-size:1.04rem}.acciones{margin-top:1.45em;flex-wrap:wrap}
   .ayuda,.registro{display:block}.ayuda h2{margin:0 0 .8rem}.registro dl{margin-top:1em}.sin-erratas{align-items:flex-start;padding:1.7rem 0;gap:.8rem}
   .sin-erratas>.icono{width:34px;height:34px}.sin-erratas h3{font-size:1.03rem}.sin-erratas p{font-size:.95rem}
@@ -105,7 +106,7 @@ input:focus,textarea:focus{outline:2px solid #27617c;outline-offset:0}
 }
 @media(max-width:510px){
   .acciones{display:grid;gap:1rem}.ver{padding:.2rem}.boton{width:100%;font-size:1rem}
-  .identidad{max-width:225px}.par{gap:.8rem;grid-template-columns:1fr}.controles{display:grid;gap:.28rem}
+  .identidad{max-width:225px}.par{gap:.8rem;grid-template-columns:1fr}.controles{display:grid;grid-template-columns:minmax(0,1fr);gap:.28rem}.campos{grid-template-columns:minmax(0,1fr)}
   .campos{padding:1.2rem;gap:.86rem}.encabezado{padding:1.25rem 3.25rem 1.35rem 1.2rem}.encabezado h2{font-size:1.35rem}
   .registro dl{grid-template-columns:1fr;gap:1rem}.pie{align-items:flex-start}
 }
