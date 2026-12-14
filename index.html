@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#092539">
+  <meta name="description" content="Consulta las correcciones de Teoría de circuitos eléctricos de Nicolás Hernández Alegría y comunica posibles erratas de la primera edición.">
+  <title>Fe de erratas · Teoría de circuitos eléctricos</title>
+  <link rel="icon" href="./circuito.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./estilos.css">
+  <script src="./sitio.js" defer></script>
+</head>
+<body id="inicio">
+  <svg class="iconos" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M12 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M17 4l3 3M9 15l4-1 9-9-3-3-9 9z"/></symbol>
+    <symbol id="abajo" viewBox="0 0 24 24"><path d="M5 12l7 7 7-7M12 4v15"/></symbol>
+    <symbol id="check" viewBox="0 0 32 32"><path d="M18 3H7a2 2 0 0 0-2 2v22a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V12L18 3v9h9M11 20l3 3 7-7"/></symbol>
+  </svg>
+  <header class="cabecera">
+    <div class="ancho barra">
+      <div class="identidad">
+        <svg class="marca" viewBox="0 0 56 24" aria-hidden="true"><circle cx="4" cy="12" r="2.6"/><path d="M7 12h8l3-7 5 14 5-14 5 14 5-14 3 7h8"/><circle cx="52" cy="12" r="2.6"/></svg>
+        <span>Teoría de circuitos eléctricos</span>
+      </div>
+      <a class="externo" href="https://github.com/NicolassHernandez/circuitos/issues" target="_blank" rel="noopener noreferrer"><span>Avisos en </span>GitHub<svg class="icono" aria-hidden="true"><use href="#ext"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section class="portada" aria-labelledby="titulo">
+      <div class="ancho presentacion">
+        <div class="grafica" aria-hidden="true"><img src="./onda.svg" alt=""></div>
+        <div class="libro"><img src="./portada.svg" width="297" height="396" alt="Portada de Teoría de circuitos eléctricos, de Nicolás Hernández Alegría"></div>
+        <p class="edicion">Primera edición <span aria-hidden="true">/</span> 2026</p>
+        <h1 id="titulo">Fe de erratas</h1>
+        <p class="bajada">Consulta las correcciones del libro. Si encuentras un error en el texto, una ecuación o un circuito, puedes comunicarlo aquí.</p>
+        <div class="acciones">
+          <a class="boton" id="abrir" href="https://github.com/NicolassHernandez/circuitos/issues/new"><svg class="icono" aria-hidden="true"><use href="#pen"/></svg>Comunicar una errata</a>
+          <a class="ver" href="#correcciones">Ver correcciones<svg class="icono" aria-hidden="true"><use href="#abajo"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <div class="ancho contenido">
+      <section id="correcciones" aria-labelledby="confirmadas">
+        <div class="titulo-listado">
+          <h2 id="confirmadas">Correcciones confirmadas</h2>
+          <span class="contador" id="total" hidden></span>
+        </div>
+        <div id="lista" aria-live="polite">
+          <p id="cargando" hidden>Consultando las correcciones…</p>
+          <noscript><p>Para consultar el registro sin JavaScript, abre el <a href="./erratas.json">archivo de correcciones</a>. Si contiene solo dos corchetes, aún no hay correcciones publicadas.</p></noscript>
+        </div>
+        <template id="vacio">
+          <div class="sin-erratas">
+            <svg class="icono" aria-hidden="true"><use href="#check"/></svg>
+            <div><h3>Aún no hay erratas confirmadas para esta edición.</h3>
+            <p>Puedes consultar los <a href="https://github.com/NicolassHernandez/circuitos/issues" target="_blank" rel="noopener noreferrer">avisos en revisión en GitHub<svg class="icono" aria-hidden="true"><use href="#ext"/></svg></a>.</p></div>
+          </div>
+        </template>
+      </section>
+      <section class="ayuda" aria-labelledby="preguntas">
+        <h2 id="preguntas">Preguntas frecuentes</h2>
+        <details><summary>¿Qué página y referencia debo indicar?</summary>
+          <p>Usa el número impreso en la página del libro. Si lees el PDF, el contador del visor puede ser distinto. Añade el número de la ecuación, figura o ejercicio, o el título de la sección y las primeras palabras del párrafo.</p>
+        </details>
+        <details><summary>¿Necesito una cuenta de GitHub?</summary>
+          <p>La consulta es libre. Para enviar un aviso necesitas iniciar sesión en GitHub. El formulario prepara el texto y te permite revisarlo antes de publicarlo. Tu nombre de usuario y el aviso serán públicos. Evita incluir datos personales o páginas completas del libro.</p>
+        </details>
+        <details><summary>¿Cuándo aparece una corrección en esta página?</summary>
+          <p>Primero se revisa el aviso. Si se confirma la errata, se publica aquí la referencia junto con el texto original y la corrección. Puedes seguir la conversación en el aviso de GitHub.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer><div class="ancho pie"><span>© 2026 Nicolás Hernández Alegría</span><a href="#inicio">Volver arriba<svg class="icono" aria-hidden="true"><use href="#abajo"/></svg></a></div></footer>
+  <dialog id="aviso" aria-labelledby="titulo-aviso" aria-describedby="privacidad">
+    <form id="formulario" action="https://github.com/NicolassHernandez/circuitos/issues/new" method="get" target="_blank" rel="noopener noreferrer">
+      <div class="encabezado">
+        <p class="edicion">Primera edición <span aria-hidden="true">/</span> 2026</p>
+        <h2 id="titulo-aviso">Comunicar una errata</h2>
+        <button type="button" class="cerrar" aria-label="Cerrar" id="cerrar"><svg class="icono" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+      <div class="campos">
+        <p id="privacidad">El aviso será <strong>público</strong>. Necesitarás una cuenta de GitHub para revisarlo y publicarlo. Evita incluir datos personales.</p>
+        <div class="par">
+          <label>Página impresa<input id="pagina" required maxlength="12" placeholder="Ej. 125 o IX" autocomplete="off" autofocus></label>
+          <label>Referencia<input id="referencia" required maxlength="85" placeholder="Sección, figura, ecuación o ejercicio"></label>
+        </div>
+        <label>¿Qué error encontraste?<textarea id="problema" required maxlength="750" rows="3" placeholder="Indica el fragmento y explica el problema."></textarea></label>
+        <label>Corrección propuesta <span>(opcional)</span><textarea id="propuesta" maxlength="600" rows="2" placeholder="Escribe cómo debería decir."></textarea></label>
+        <p id="mensaje" role="status" hidden></p>
+        <div class="controles">
+          <button class="boton" type="submit">Continuar en GitHub<svg class="icono" aria-hidden="true"><use href="#ext"/></svg></button>
+          <button class="copiar" type="button" id="copiar">Copiar aviso</button>
+        </div>
+        <p class="nota">Se abrirá un borrador en otra pestaña. Para enviarlo, pulsa <strong>Create</strong> en GitHub.</p>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
