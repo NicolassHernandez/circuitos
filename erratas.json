@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "pagina": "125",
+    "referencia": "PRUEBA · Ejemplo ficticio",
+    "dice": "I = (12 V) / (4 Ω) = 2 A",
+    "debeDecir": "I = (12 V) / (4 Ω) = 3 A"
+  }
+]
